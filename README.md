@@ -1,68 +1,58 @@
 # 👋 Hi, I'm Wassim Farah
 
-### 🌐 Software Developer | Open Source Enthusiast
+### 🌐 Full-Stack Product Engineer · Tech Lead · IT Support
 
-📍 **Location:** Monastir, Tunisia  
-📧 **Email:** [wassimfarah.dev@gmail.com](mailto:wassimfarah.dev@gmail.com)  
-🔗 **LinkedIn:** [/in/wassimfarah/](https://www.linkedin.com/in/wassimfarah)  
-🔗 **GitHub:** [github.com/wassimfarah](https://github.com/wassimfarah)  
+📍 **Location:** Doha, Qatar
+📧 **Email:** [wassimfarah.dev@gmail.com](mailto:wassimfarah.dev@gmail.com)
+🌐 **Portfolio:** [wassimfarah.com](https://wassimfarah.com)
+🔗 **LinkedIn:** [/in/wassimfarah](https://www.linkedin.com/in/wassimfarah)
 🔗 **GitLab:** [gitlab.com/wassimfarah.development](https://gitlab.com/wassimfarah.development)
 
+---
+
+### 🖥️ **About**
+
+Full-stack product engineer based in Doha — I build, deploy, and maintain business software end to end: ERP systems, marketplaces, SaaS platforms, and internal tools. Also experienced in hands-on IT support: infrastructure, migrations, backups, and end-user training.
+
+📌 *Most of my production work lives in private client repositories — case studies are on [wassimfarah.com](https://wassimfarah.com).*
 
 ---
 
-### 🖥️ **Profile Summary**
-Passionate software developer delivering high-quality solutions that align with business goals. Experienced in full-stack web development, Python, AI-driven applications, and cloud technologies. I believe in the power of open-source collaboration and constantly seek to learn and grow through contributing to innovative projects.
+### 🚀 **Technical Skills**
 
----
+**💻 Software Development**
+- **Languages:** TypeScript, JavaScript, Python, SQL, C, Java
+- **Frontend:** React, Next.js, Angular, Tailwind CSS, Material-UI
+- **Backend:** NestJS, Express, Fastify, Flask, Spring Boot, REST APIs, JWT/RBAC
+- **Data:** PostgreSQL, Supabase, MongoDB, MySQL, SQLite, Redis, Prisma, Drizzle ORM
+- **Mobile & Desktop:** Capacitor (Android/iOS), Electron, PyQt6, Tkinter
+- **Testing:** Vitest, Playwright, Fast-Check
+- **Integrations:** Stripe, PayPal, OpenAI models, Socket.IO, Leaflet/Mapbox
 
-### 💼 **Work Experience**
-
-**DRTechnologies** | _Full-Stack Web Developer_  
-_February 2024 - May 2024_  
-- Developed a full-stack web solution featuring AI-powered intuitive image processing.
-- Enhanced user interaction and performance with advanced AI algorithms.
-- Technologies: **Next.js**, **Python**, **Flask**, **MongoDB**, **OpenCV**.
-
-**EcotourismeTunisie** | _Full-Stack Web Developer_  
-_December 2023 - January 2024_  
-- Developed and designed a web application to streamline client-agency interactions and automate workflows.
-- Technologies: **React.js**, **Node.js**, **Express.js**, **MongoDB**.
-
----
-
-### 🚀 **Skills & Technologies**
-
-- **Languages:** JavaScript, TypeScript, Python, C, C#, Java
-- **Web Development:** React.js, Next.js, Node.js, Express.js, NestJS, Flask, GraphQL
-- **Databases & Cloud:** MongoDB, MySQL, PostgreSQL, Redis, AWS
-- **DevOps & CI/CD:** Docker, Kubernetes, Nginx, GitHub Actions, GitLab CI/CD
-- **Version Control:** Git, GitHub, GitLab
-- **Methodologies:** Agile, Scrum
-- **Soft Skills:** Effective communication, team coordination, project management
+**🛠️ IT Support & Infrastructure**
+- **Helpdesk:** PC maintenance & installs, printer setup, user accounts, software installation, end-user training
+- **Infrastructure:** VPS setup & hosting, backups, database hosting & migration, networking basics
+- **Systems:** Windows environments, Linux, Docker, Nginx, PM2
+- **Office IT:** Excel, ERP/POS software support, Odoo
+- **Ops:** GitHub Actions CI/CD, production deployment & monitoring
 
 ---
 
 ### 🎓 **Education**
 
-**Faculty of Sciences Monastir**  
-_Bachelor of Computer Science_  
-2021 - 2024, Monastir
-
----
-
-### 📜 **Certifications**
-- AWS Cloud Technical Essentials
-- The MERN Fullstack Guide
-- NDG Linux Essentials
+**Faculty of Sciences of Monastir** — _Bachelor's in Computer Science, Software Engineering and Information Systems_ (2021 – 2024)
 
 ---
 
 ### 📈 **GitHub Stats**
+
 ![Wassim's GitHub Stats](https://github-readme-stats.vercel.app/api?username=wassimfarah&show_icons=true&theme=radical)
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=wassimfarah&layout=compact&theme=radical)
 
 ---
 
 ### 🌟 **Let's Connect!**
+
 Feel free to reach out via [LinkedIn](https://www.linkedin.com/in/wassimfarah/) or [email](mailto:wassimfarah.dev@gmail.com)!
+
+![Profile views](https://komarev.com/ghpvc/?username=wassimfarah&color=blue&style=flat&label=Profile+views)
